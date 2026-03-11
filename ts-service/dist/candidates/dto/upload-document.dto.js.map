@@ -1,0 +1,1 @@
+{"version":3,"file":"upload-document.dto.js","sourceRoot":"","sources":["../../../src/candidates/dto/upload-document.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,qDAAqD;AACrD,iEAA2D;AAE3D,MAAa,iBAAiB;CAI7B;AAJD,8CAIC;AADC;IAFC,IAAA,4BAAU,GAAE;IACZ,IAAA,wBAAM,EAAC,8BAAY,EAAE,EAAE,OAAO,EAAE,gCAAgC,MAAM,CAAC,MAAM,CAAC,8BAAY,CAAC,CAAC,IAAI,CAAC,IAAI,CAAC,EAAE,EAAE,CAAC;;uDAChF"}
